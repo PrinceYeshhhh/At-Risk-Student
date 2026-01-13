@@ -1,0 +1,31 @@
+{
+  "version": "2.0",
+  "model_type": "xgboost",
+  "trained_at": "2026-01-12T14:52:02.645530",
+  "metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "confusion_matrix": [
+      [
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2
+      ]
+    ],
+    "roc_auc": 1.0
+  },
+  "n_samples": 31,
+  "n_features": 30
+}
